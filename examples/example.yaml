@@ -1,0 +1,10 @@
+steps:
+- name: sum_two
+  function: example.sum_two
+  params:
+    - a: 1
+    - b: 2
+- name: add_one
+  function: fexample.add_one
+  dependencies:
+    - sum_two
