@@ -7,7 +7,8 @@ requires-python = ">=3.9"
 dependencies = [
     "redis",
     "rq",
-    "pyyaml"
+    "pyyaml",
+    "pydantic"
 ]
 
 [build-system]
